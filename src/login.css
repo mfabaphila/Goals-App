@@ -1,4 +1,58 @@
 .hero-img img{
-    height: 500px;
-    width: 250px;
+    height: 300px;
+
+}
+
+.login{
+    display: flex;
+    gap: 30px;
+    box-sizing: border-box;
+    max-width: 70%;
+    width: 600px;
+  
+    margin: auto;
+}
+
+fieldset{
+  height: 300px;
+  box-sizing: border-box;
+  color: salmon;
+  border: 2px solid saddlebrown;
+  border-radius: 10px;
+}
+
+input{
+  height: 25px;  
+  width: 200px;
+}
+
+label{
+    display: block;
+     height: 25px;  
+  width: 200px;
+color: salmon;
+font-size: larger;
+}
+
+ label{
+      display: block;
+}
+
+legend{
+    color: brown;
+    font-size: large;
+}
+
+button{
+background-color: lightseagreen;
+color: burlywood;
+font-size: larger;
+height: 30px;
+width: 100px;
+border-radius: 10px;
+font-weight: bold;
+}
+
+button:hover{
+    background-color: lightskyblue;
 }

@@ -37,6 +37,7 @@ return(
         <div className="hero-img">
            <img src="/happy.jpg" alt="hero-image"/>
         </div>
+        <div className="main"> 
         <form onSubmit={loginUser}> 
         <fieldset>
             <legend>Enter Login Details</legend>
@@ -82,7 +83,7 @@ return(
         <button>Login</button>
          </form>
     </div>
-    
+    </div>
     </>
 )
 }
